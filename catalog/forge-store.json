@@ -5232,19 +5232,19 @@
       "releases": {
         "stable": {
           "tag": "rolling",
-          "date": "2026-11-25",
+          "date": "2026-12-14",
           "assets": {
             "cia": {
               "name": "BanjoRecompiled3D-3ds.cia",
-              "size": 7482304,
+              "size": 7541184,
               "url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-3ds.cia",
-              "sha256": "e9a8ab6f26ed56f16f339fd82cba64d1f4142d6348442d66bbc551b14e44cb2d"
+              "sha256": "2cf12c7a5bbd1b677266cfb9e0264775118e82d126116fdc4e5bcde0fe3f7491"
             },
             "3dsx": {
-              "name": "BanjoRecompiled3D-3ds-6a67fc3.zip",
-              "size": 5499605,
-              "url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-3ds-6a67fc3.zip",
-              "sha256": "82d1bd204f95087741ebe4909dfa7b295035e3264b2af2c795856069d4067598"
+              "name": "BanjoRecompiled3D-3ds-eaaf4e1.zip",
+              "size": 5549110,
+              "url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-3ds-eaaf4e1.zip",
+              "sha256": "646dc286ba3d34e7eae27173e808296773f829f035ab7f5474ae0b7ebf734a26"
             }
           },
           "notes": {
@@ -5300,21 +5300,21 @@
         "3dsx": [
           {
             "type": "downloadUrl",
-            "name": "BanjoRecompiled3D-3ds-6a67fc3.zip",
-            "url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-3ds-6a67fc3.zip",
-            "output": "%TMP%/BanjoRecompiled3D-3ds-6a67fc3.zip",
-            "size": 5499605,
-            "sha256": "82d1bd204f95087741ebe4909dfa7b295035e3264b2af2c795856069d4067598"
+            "name": "BanjoRecompiled3D-3ds-eaaf4e1.zip",
+            "url": "https://github.com/oneup03/BanjoRecomp3D/releases/download/rolling/BanjoRecompiled3D-3ds-eaaf4e1.zip",
+            "output": "%TMP%/BanjoRecompiled3D-3ds-eaaf4e1.zip",
+            "size": 5549110,
+            "sha256": "646dc286ba3d34e7eae27173e808296773f829f035ab7f5474ae0b7ebf734a26"
           },
           {
             "type": "extractFile",
-            "file": "%TMP%/BanjoRecompiled3D-3ds-6a67fc3.zip",
+            "file": "%TMP%/BanjoRecompiled3D-3ds-eaaf4e1.zip",
             "input": "^3ds/BanjoRecomp",
             "output": "/3ds/BanjoRecomp"
           },
           {
             "type": "deleteFile",
-            "file": "%TMP%/BanjoRecompiled3D-3ds-6a67fc3.zip"
+            "file": "%TMP%/BanjoRecompiled3D-3ds-eaaf4e1.zip"
           },
           {
             "type": "requireFile",
@@ -7145,9 +7145,6 @@
         "ids": [
           6686
         ],
-        "files": [
-          "%3DSX%/mgba.3dsx"
-        ],
         "uu": "mGBA"
       }
     },
@@ -7984,7 +7981,6 @@
           868562
         ],
         "files": [
-          "%3DSX%/nimbus.3dsx",
           "/3ds/nimbus.3dsx"
         ],
         "uu": "Nimbus"
