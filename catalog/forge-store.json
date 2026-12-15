@@ -2689,9 +2689,6 @@
       "detect": {
         "ids": [
           369360
-        ],
-        "files": [
-          "/3ds/legend-of-doom/legend-of-doom-3ds.3dsx"
         ]
       }
     },
@@ -4689,7 +4686,11 @@
       "detect": {
         "ids": [
           600985
-        ]
+        ],
+        "files": [
+          "%3DSX%/StarHaven.3dsx"
+        ],
+        "uu": "Star Haven"
       }
     },
     {
@@ -5007,7 +5008,6 @@
           1004366
         ],
         "files": [
-          "%3DSX%/DK64.3dsx",
           "/3ds/DK64/DK64.3dsx"
         ],
         "uu": "Donkey Kong 64 3D"
@@ -5334,7 +5334,6 @@
           1006414
         ],
         "files": [
-          "%3DSX%/BanjoRecomp.3dsx",
           "/3ds/BanjoRecomp/BanjoRecomp.3dsx"
         ],
         "uu": "Banjo: Recompiled 3D"
