@@ -2689,6 +2689,9 @@
       "detect": {
         "ids": [
           369360
+        ],
+        "files": [
+          "/3ds/legend-of-doom/legend-of-doom-3ds.3dsx"
         ]
       }
     },
@@ -8082,20 +8085,20 @@
       "icon": "assets/community/3dsdl/icon.webp",
       "releases": {
         "stable": {
-          "tag": "v0.10.0",
-          "date": "2026-11-29",
+          "tag": "v0.10.1",
+          "date": "2026-12-16",
           "assets": {
             "cia": {
               "name": "3dsDL.cia",
-              "size": 3097536,
-              "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.cia",
-              "sha256": "03feaa778329636f03048311b32bb9e1f905e16f7d43d9c4b5f59ba9feb6bcc8"
+              "size": 3130304,
+              "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.cia",
+              "sha256": "8a83c7d7ca2efa7dba595a83a52612476cd978b772dce0ece1def43ef44fa6e8"
             },
             "3dsx": {
               "name": "3dsDL.3dsx",
-              "size": 4154388,
-              "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.0/3dsDL.3dsx",
-              "sha256": "4b6b7de510baa552b852bfa2446700a34d9cb8bba8a60b4eede89eb8c5f12312"
+              "size": 4208880,
+              "url": "https://github.com/ankushKun/3dsDL/releases/download/v0.10.1/3dsDL.3dsx",
+              "sha256": "d5a937ceaa4aee7be3d6b82435dc187bc9f6b24337aa060cefc66c479a5457a8"
             }
           },
           "notes": {
@@ -8125,7 +8128,7 @@
             ]
           },
           "ciaTitle": "0004000003d5d100",
-          "ciaVersion": 2575
+          "ciaVersion": 2591
         }
       },
       "install": {
