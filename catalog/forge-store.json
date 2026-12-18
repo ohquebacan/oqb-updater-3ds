@@ -2913,87 +2913,24 @@
       "folder": "/3ds/Starwing/",
       "releases": {
         "stable": {
-          "tag": "v1.1",
-          "date": "2026-10-19",
+          "tag": "v2.0",
+          "date": "2026-12-17",
           "o3ds": false,
           "assets": {
             "3dsx": {
               "name": "Starwing-3DS.3dsx",
-              "size": 5586492
+              "size": 5394440,
+              "sha256": "2c27fd6dbe69686b6331e94a468b09d4255bb4f9ea87b8b319b307c7e811961a"
             },
             "cia": {
               "name": "Starwing-3DS.cia",
-              "size": 4670400
-            },
-            "sums": {
-              "name": "Starwing-3DS-SHA256SUMS.txt",
-              "size": 345
-            }
-          },
-          "notes": {
-            "es": [
-              "Mejoras de renderizado PICA, audio y memoria.",
-              "Velocidad Original, interpolación y límite de 60 FPS por defecto.",
-              "Aviso de compatibilidad para Old 3DS."
-            ],
-            "en": [
-              "Improved PICA rendering, audio processing and memory use.",
-              "Original speed, interpolation and a 60 FPS cap by default.",
-              "Old 3DS compatibility notice."
-            ],
-            "pt": [
-              "Renderização PICA, processamento de áudio e uso de memória melhorados.",
-              "Velocidade original, interpolação e limite de 60 FPS por padrão.",
-              "Aviso de compatibilidade com Old 3DS."
-            ],
-            "it": [
-              "Rendering PICA, elaborazione audio e uso della memoria migliorati.",
-              "Velocità Original, interpolazione e limite a 60 FPS di default.",
-              "Avviso di compatibilità per Old 3DS."
-            ],
-            "fr": [
-              "Rendu PICA, traitement audio et utilisation mémoire améliorés.",
-              "Vitesse d'origine, interpolation et limite à 60 FPS par défaut.",
-              "Avertissement de compatibilité Old 3DS."
-            ],
-            "de": [
-              "Verbessertes PICA-Rendering, Audioverarbeitung und Speichernutzung.",
-              "Standardmäßig Originaltempo, Interpolation und 60-FPS-Limit.",
-              "Kompatibilitätshinweis für Old 3DS."
-            ],
-            "ru": [
-              "Улучшены рендеринг PICA, обработка звука и расход памяти.",
-              "По умолчанию оригинальная скорость, интерполяция и ограничение 60 FPS.",
-              "Предупреждение о совместимости с Old 3DS."
-            ],
-            "ja": [
-              "PICA描画、音声処理、メモリ使用を改善。",
-              "初期設定でオリジナル速度、補間、60 FPS上限。",
-              "Old 3DSの互換性に関する注意を表示。"
-            ]
-          },
-          "ciaTitle": "0004000005f58b00",
-          "ciaVersion": 87
-        },
-        "experimental": {
-          "tag": "v1.2-E3",
-          "date": "2026-11-21",
-          "o3ds": true,
-          "assets": {
-            "3dsx": {
-              "name": "Starwing-3DS.3dsx",
-              "size": 5352312,
-              "sha256": "cb671f33212a3553b6d3a2456a0ec33427c4b576349863ebc2d0b56406a617d1"
-            },
-            "cia": {
-              "name": "Starwing-3DS.cia",
-              "size": 4453312,
-              "sha256": "def89991e18f1ee25e996b74355d72df00d648e99ec3db5f7d66c7f4bb115c92"
+              "size": 4481984,
+              "sha256": "17812e30b1b1d219ae1d7504989e17e7aa562b95463460382766f0b7fa2114bf"
             },
             "sums": {
               "name": "Starwing-3DS-SHA256SUMS.txt",
               "size": 345,
-              "sha256": "a4bb134a09b0afd5d255d8baa7c8a38c58f1c746da19a06d2b444429df3e2f77"
+              "sha256": "15da34d8923bd66ac64f1ca8f84978bf8a785840f5bc1832e54ca2b2e789a1ac"
             }
           },
           "notes": {
@@ -3023,7 +2960,7 @@
             ]
           },
           "ciaTitle": "0004000005f58b00",
-          "ciaVersion": 105
+          "ciaVersion": 165
         }
       },
       "requires": [
