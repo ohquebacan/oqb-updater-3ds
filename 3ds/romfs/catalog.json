@@ -7084,9 +7084,6 @@
         "ids": [
           6686
         ],
-        "files": [
-          "%3DSX%/mgba.3dsx"
-        ],
         "uu": "mGBA"
       }
     },
@@ -7923,7 +7920,6 @@
           868562
         ],
         "files": [
-          "%3DSX%/nimbus.3dsx",
           "/3ds/nimbus.3dsx"
         ],
         "uu": "Nimbus"
@@ -9009,20 +9005,20 @@
       "icon": "assets/community/recorder/icon.webp",
       "releases": {
         "stable": {
-          "tag": "v2.1.0",
-          "date": "2026-12-11",
+          "tag": "v2.2.0",
+          "date": "2026-12-22",
           "assets": {
             "cia": {
               "name": "3ds-recorder.cia",
-              "size": 8852416,
-              "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.cia",
-              "sha256": "5fa5d6a93fb17b6989516ec55fe173e5937cbc8e9cd9a06ad268e8be867f943d"
+              "size": 8938432,
+              "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/3ds-recorder.cia",
+              "sha256": "7ca8c08e79350edc2200e8a077a4577139b0b7a123db80c868bd144ee630ea55"
             },
             "3dsx": {
               "name": "3ds-recorder.3dsx",
-              "size": 8847392,
-              "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.1.0/3ds-recorder.3dsx",
-              "sha256": "f4ea54ba9660bf451290a81be517acde130f496fb5fbdf09c451c37002640a6a"
+              "size": 8947124,
+              "url": "https://github.com/BolgarMaxym97/3ds-recorder/releases/download/v2.2.0/3ds-recorder.3dsx",
+              "sha256": "bfec9f74a0d1c7f8c09342538d2acac537a4830ce63d41a564a32a736fc77047"
             }
           },
           "notes": {
@@ -9052,7 +9048,7 @@
             ]
           },
           "ciaTitle": "000400000b3da300",
-          "ciaVersion": 2064
+          "ciaVersion": 2090
         }
       },
       "install": {
