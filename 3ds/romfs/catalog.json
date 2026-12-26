@@ -7079,16 +7079,7 @@
       "sourceUrl": "https://github.com/mgba-emu/mgba",
       "verifiedAt": "2026-11-12",
       "releasePinned": true,
-      "pixelIcon": false,
-      "detect": {
-        "ids": [
-          6686
-        ],
-        "files": [
-          "%3DSX%/mgba.3dsx"
-        ],
-        "uu": "mGBA"
-      }
+      "pixelIcon": false
     },
     {
       "id": "psx3d",
@@ -7923,7 +7914,6 @@
           868562
         ],
         "files": [
-          "%3DSX%/nimbus.3dsx",
           "/3ds/nimbus.3dsx"
         ],
         "uu": "Nimbus"
