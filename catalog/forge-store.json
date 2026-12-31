@@ -1568,11 +1568,7 @@
       "detect": {
         "ids": [
           369197
-        ],
-        "files": [
-          "%3DSX%/tmc-3ds-v2.2.3dsx"
-        ],
-        "uu": "zelda-tmc-3ds"
+        ]
       }
     },
     {
@@ -5593,8 +5589,10 @@
           1005134
         ],
         "files": [
+          "%3DSX%/Goemon64.3dsx",
           "/3ds/Goemon64/Goemon64.3dsx"
-        ]
+        ],
+        "uu": "Goemon 64: Recompiled 3D"
       }
     },
     {
